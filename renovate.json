@@ -1,6 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["github>chainringlabs/renovate-config"],
+  "enabled": false,
   "packageRules": [
     {
       "description": "The Dagster libraries must match the host webserver and daemon (greco-home-builder, dagster/dagster-k8s). One grouped PR, never automerged: merge it by hand together with the host image PR.",

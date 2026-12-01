@@ -1,5 +1,11 @@
 # grecohome-dagster
 
+> [!IMPORTANT]
+> **This repository is retired.** Its silver and gold processing moved to
+> [Sluice](https://github.com/tgrecojr/sluice) on 2026-12-01, and the Dagster deployment it
+> ran on has been removed. Nothing here is deployed or maintained. The code and its history
+> are kept as the record of how the tables were first built; new work happens in Sluice.
+
 A monorepo of personal health data pipelines, orchestrated by self-hosted
 [Dagster](https://dagster.io/), in three layers:
 
